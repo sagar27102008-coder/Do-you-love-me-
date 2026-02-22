@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Do You Love Me? 💖</title>
+
+<style>
+
+body{
+  font-family: Arial, sans-serif;
+  background:#ffe6e6;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+  margin:0;
+  overflow:hidden;
+}
+.container{
+  text-align:center;
+  background:white;
+  padding:40px;
+  border-radius:20px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.15);
+  width:380px;
+  position:relative;
+
+
+}
+.gif-container img{
+  width:160px;
+  height:160px;
+  object-fit:cover;
+  margin-bottom:20px;
+}
+h1{
+  font-size:26px;
+  color:#d32f2f;
+  margin-bottom:30px;
+}
+.btn-group{
+  display:flex;
+  justify-content:center;
+  gap:20px;
+}
+button{
+  padding:12px 24px;
+  font-size:18px;
+  border:none;
+  border-radius:50px;
+  cursor:pointer;
+  font-weight:bold;
+}
+#yes-btn{
+  background:#4CAF50;
+  color:white;
+}
+#no-btn{
+  background:#f44336;
+  color:white;
+  position:relative;
+}</style>
+</head>
+<body>
+<div class="container">
+  <div class="gif-container">
+    <img id="main-image"
+    src="https://i.pinimg.com/originals/d8/b9/71/d8b97168488fdb3eb9533da493c8fa95.gif">
+  </div>
+  <h1 id="question">Do you love me? 🥺</h1>
+  <div class="btn-group">
+    <button id="yes-btn">Yes 💚</button>
+    <button id="no-btn">No ❌</button>
+  </div>
+</div>
+<script>
+const question = document.getElementById("question");
+const mainImage = document.getElementById("main-image");
+const yesBtn = document.getElementById("yes-btn");
+const noBtn = document.getElementById("no-btn");
+const container = document.querySelector(".container");
+const noTexts = [
+  "Soch le ache se 🤨",
+  "Ek aur baar soch le 🙄",
+  "Maan ja na 😭"
+];
+const sadGifs = [
+  "https://media.tenor.com/0XxZLMzjYV0AAAAj/dudu-crying-texting.gif",
+  "https://i.pinimg.com/originals/c5/95/8d/c5958d94d021ef645bd81bc05cdfe36a.gif",
+  "https://media4.giphy.com/media/W5aG2ZXhxF4l0Z9Iha/giphy.gif"
+];
+let clickCount = 0;
+noBtn.addEv
